@@ -1,0 +1,345 @@
+@import url("./global.css");
+
+body {
+    font-family: var(--font-title);
+    color: var(--color-secundary-white);
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 30px;
+    background-color: var(--color-secundary-white);
+}
+
+.nav-group {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: var(--color-neutral-black);
+    font-weight: 500;
+}
+
+.nav-bar-item {
+    position: relative;
+    font-family: var(--font-title);
+    color: var(--color-neutral-black);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-bar-item.active {
+    color: var(--color-primary-blue);
+    font-weight: bold;
+}
+
+.contact-btn {
+    border: none;
+    padding: 8px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: var(--color-primary-blue);
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 100px;
+    background-color: var(--color-primary-blue-10);
+}
+
+main .hero-text {
+    max-width: 500px;
+}
+
+main .hero-text h1 {
+    font-family: var(--font-title);
+    font-size: 30px;
+    color: var(--color-neutral-black);
+    margin-bottom: 20px;
+}
+
+main .hero-text p {
+    font-size: 16px;
+    color: var(--color-neutral-gray);
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.span-hero {
+    color: var(--color-primary-blue);
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-buttons a {
+    text-decoration: none;
+    font-size: 15px;
+    border-radius: 5px;
+    padding: 8px 55px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary-blue);
+    color: var(--color-secundary-white);
+}
+
+
+.btn-secondary {
+    border: 1px solid;
+    border-radius: 10px;
+    color: var(--color-primary-blue);
+    background-color: var(--color-secundary-white);
+}
+
+
+.hero-image img {
+    width: 536px;
+    height: 515px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    background-color: var(--color-secundary-white);
+    padding: 40px 0px;
+}
+
+.feature-card {
+    background-color: var(--color-secundary-white);
+    width: 220px;
+    height: 130px;
+    border-radius: 10px;
+    box-shadow: 3px 7px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    padding: 20px 10px;
+}
+
+
+.feature-card img {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 10px;
+}
+
+.feature-card h3 {
+    font-size: 16px;
+    color: var(--color-neutral-black);
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-family: var(--font-title);
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: var(--color-neutral-gray);
+}
+
+.text-phone {
+    color: var(--color-neutral-black);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+    margin: 84px;
+}
+
+.text-phone p {
+    color: var(--color-neutral-gray);
+    width: 665px;
+    gap: 30px;
+}
+
+.icon-top {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.icon-tittle {
+    display: flex;
+    flex-direction: column;
+}
+
+.icon-tittle h4 {
+    color: var(--color-neutral-black);
+    font-size: var(--font-h4);
+    font-family: var(--font-title);
+}
+
+.icon-tittle p {
+    color: var(--color-neutral-gray);
+    font-size: var(--font-body);
+    font-family: var(--font-title);
+}
+
+
+.phone {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.phone .left {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.phone .left p {
+    color: var(--color-neutral-gray);
+    width: 445px;
+}
+
+.phone .left h2 {
+    color: var(--color-neutral-black);
+    width: 516px;
+}
+
+.span-phone {
+    color: var(--color-primary-blue);
+}
+
+
+.icon-top {
+    display: flex;
+    align-items: center;
+}
+
+.cards-section {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    padding: 60px 0;
+    font-family:var(--font-title);
+}
+
+.card {
+    width: 500px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.card p {
+    color: var(--color-neutral-gray);
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.card.light {
+    background-color: var(--color-secundary-white);
+    border-radius: 20px;
+}
+
+.card .btn-ligth {
+    padding: 12px 28px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 15px;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    color: var(--color-secundary-white);
+}
+
+
+.card.light .btn-ligth {
+    background-color: var(--color-primary-blue);
+    border: 1px solid var(--color-primary-blue);
+}
+
+
+
+.card.blue {
+    background-color: var(--color-primary-blue);
+    color: var(--color-secundary-white);
+    border-radius: 20px;
+}
+
+.card.blue p {
+    color: var(--color-secundary-white);
+}
+
+.card .btn-blue {
+    padding: 12px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 15px;
+    transition: background-color 0.3s;
+    text-decoration: none;
+    color: var(--color-primary-blue);
+    background-color: var(--color-secundary-white);
+}
+
+.card.btn-blue .btn-blue {
+    background-color: var(--color-secundary-white);
+    border: 1px solid var(--color-secundary-white);
+}
+
+.section-sponsors{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container-sponsors{
+    display: flex;
+    gap: 80px;
+}
+
+.section-sponsors h2{
+    font-family: var(--font-title);
+    font-size: var(--font-h3);
+    color: var(--color-neutral-black);
+}
+
+.section-subscribe{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-subscribe h2{
+    color: var(--color-neutral-black);
+    width: 478px;
+}
+
+

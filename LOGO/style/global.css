@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary-blue-10: #1090CB1a;
+    --color-primary-blue: #1090CB;
+
+    --color-secundary-white: #ffff;
+
+    --color-neutral-gray: #5C5C5C;
+    --color-neutral-black: #000000;
+
+    /* Fontes */
+
+    --font-h1: 35px;
+    --font-h2: 30px;
+    --font-h3: 25px;
+    --font-h4: 18px;
+    --font-body1: 16px;
+    --font-body2: 14px;
+
+    --font-title: "Poppins", sans-serif;
+}
